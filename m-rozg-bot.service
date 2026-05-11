@@ -1,0 +1,15 @@
+[Unit]
+Description=Mandarin Rozg Bot - Telegram Giveaway Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/m_rozg_bot
+Environment="PATH=/opt/m_rozg_bot/venv/bin"
+ExecStart=/opt/m_rozg_bot/venv/bin/python3 /opt/m_rozg_bot/main.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
